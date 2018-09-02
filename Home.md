@@ -1,4 +1,4 @@
-# Documentation - Couple Interaction Detector
+# Documentation - Pair Interaction Detector
 
 `What is this project about? We records videos of people at group meeting and monitor the people who they were interacting`
 
