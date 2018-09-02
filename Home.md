@@ -9,7 +9,7 @@
 * Don't change the folders/files order and name anyway!
 * The Cameras can work using usb 2.0 and intel GPU only [if you have NVIDIA try to use but you'll need a specific version]
 
-## How To Config Locally?
+## How To Config?
     * Installation:
         * Into 'Install' folder - Run the file 'Install_Env_Var.bat'
     * Uninstallation:
