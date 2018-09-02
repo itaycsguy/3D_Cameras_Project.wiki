@@ -27,7 +27,7 @@
         * Using PoseDetector.py script you can fetch each frames key-points as an application service.
         * run: py PoseDetector.py --help to see all your options
 
-### Example 1 - No Interaction:
+### Example 1 - No Interactions:
 ![No_Interaction](https://github.com/itaycsguy/3D_Cameras_Project/blob/master/snapshots/no_one.jpg)
 ### Example 2 - One Interaction:
 ![One_Interaction](https://github.com/itaycsguy/3D_Cameras_Project/blob/master/snapshots/pair_down.jpg)
