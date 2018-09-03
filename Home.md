@@ -4,7 +4,7 @@
 
 `Why is it important to solve? There are many group meetings that need to detect who the strong or the weak is`
 
-[Download '3D_Project'](https://drive.google.com/file/d/16GK4lvuIlnhg0S6yUQnEbrKJXHQTaHCc/view?usp=sharing)
+[Download '3D_Project'](https://drive.google.com/file/d/1t9bKqNCGifTsU9xnDGQ7fyCbzjG18PN4/view?usp=sharing)
 
 * Don't change the folders/files order and name anyway!
 * The Cameras can work using usb 2.0 and intel GPU only [if you have NVIDIA try to use but you'll need a specific version]
