@@ -42,6 +42,6 @@
 ### Example 7 - Two Interactions:
 ![Two_Interactions](https://github.com/itaycsguy/3D_Cameras_Project/blob/master/snapshots/pairs_hosrizontal.jpg)
 
-[Video Of Pair Interaction Detector at Group Meeting In Action](https://www.youtube.com/embed/knaY8AsZOH4)
+[Video Of Pair Interaction Detector at Group Meeting In Action](https://www.youtube.com/embed/ihOj2SVYjaU)
 
 Thanks and have fun!
